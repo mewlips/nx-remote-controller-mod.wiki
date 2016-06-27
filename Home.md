@@ -1,6 +1,6 @@
 Welcome to the nx-remote-controller-mod wiki!
 
-* [[Live view capture]]
-* [[OSD Capture]]
+* [[How to capture live view]]
+* [[How to capture OSD]]
 * [[Input events injection]]
 * [[Input events capturing from di-camera-app]]
